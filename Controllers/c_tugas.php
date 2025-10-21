@@ -23,7 +23,7 @@ if (!empty($_GET['aksi'])) {
     }
  } else {
      //memanggil fungsi tampildata yang ada di kelas m_user
-        $users = $user->tampil_data();
+        $tugasx = $tugas->tampil_data();
    }
 } catch (Exception $e){
     echo $e->getMessage();
